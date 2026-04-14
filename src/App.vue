@@ -4,8 +4,9 @@ const today = new Date().toLocaleDateString('fr-FR')
 </script>
 <template>
 <header>
-<p>Nom : Achraf ADDAQ</p>
+<p>Nom : Achraf ADDAQQ</p>
 <p>Date : {{ today }}</p>
 <p>Build : {{ buildId }}</p>
+<p> V </p>
 </header>
 </template>
