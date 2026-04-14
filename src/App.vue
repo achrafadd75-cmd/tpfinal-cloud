@@ -7,6 +7,6 @@ const today = new Date().toLocaleDateString('fr-FR')
 <p>Nom : Achraf ADDAQQ</p>
 <p>Date : {{ today }}</p>
 <p>Build : {{ buildId }}</p>
-<p> V </p>
+
 </header>
 </template>
